@@ -619,6 +619,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .e-item:nth-child(1) { grid-column: span 12; }
   .e-item:nth-child(2) { grid-column: span 6; }
   .e-item:nth-child(3) { grid-column: span 6; }
+  .ent-grid.g6 { grid-template-rows: 460px 380px 340px; }
+  .ent-grid.g6 .e-item:nth-child(n+4) { grid-column: span 4; }
   .e-item img {
     width: 100%; height: 100%; object-fit: cover; display: block;
     transition: transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -1748,6 +1750,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* Portfolio tablet — reduz alturas de linha */
     .port-grid { grid-template-rows: 300px 280px 280px 260px; }
     .ent-grid { grid-template-rows: 320px 260px; }
+    .ent-grid.g6 { grid-template-rows: 320px 260px 240px; }
   }
 
   @media (max-width: 768px) {
@@ -1768,6 +1771,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .ent-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
     .e-item:nth-child(1) { grid-column: span 2; aspect-ratio: 16/9; }
     .e-item:nth-child(2), .e-item:nth-child(3) { grid-column: span 1; aspect-ratio: 4/3; }
+    .ent-grid.g6 .e-item:nth-child(4),
+    .ent-grid.g6 .e-item:nth-child(5) { grid-column: span 1; aspect-ratio: 4/3; }
+    .ent-grid.g6 .e-item:nth-child(6) { grid-column: span 2; aspect-ratio: 16/9; }
     .ent-loc { flex-direction: column; gap: 0.35rem; }
     .p-item:nth-child(1),
     .p-item:nth-child(2),
@@ -2038,6 +2044,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="e-item"><img src="catalao-piscina.jpg" alt="Piscina ao pôr do sol, empreendimento em Catalão, Goiás" loading="lazy" /></div>
           <div class="e-item"><img src="catalao-varanda.jpg" alt="Área de lazer com vista para o lago, Catalão, Goiás" loading="lazy" /></div>
           <div class="e-item"><img src="catalao-aerea.jpg"   alt="Vista aérea do empreendimento, Catalão, Goiás" loading="lazy" /></div>
+        </div>
+      </div>
+
+      <div class="ent-group">
+        <div class="ent-loc"><strong>Luanda</strong><span>Angola</span></div>
+        <div class="ent-grid g6">
+          <div class="e-item"><img src="luanda-fachada.webp"   alt="Fachada do condomínio em Luanda, Angola" loading="lazy" /></div>
+          <div class="e-item"><img src="luanda-piscinas.webp"  alt="Piscinas e torres do condomínio em Luanda, Angola" loading="lazy" /></div>
+          <div class="e-item"><img src="luanda-aerea.webp"     alt="Vista aérea da piscina em Luanda, Angola" loading="lazy" /></div>
+          <div class="e-item"><img src="luanda-padel.webp"     alt="Quadra de padel do condomínio em Luanda, Angola" loading="lazy" /></div>
+          <div class="e-item"><img src="luanda-praca.webp"     alt="Praça e área de convivência em Luanda, Angola" loading="lazy" /></div>
+          <div class="e-item"><img src="luanda-academia.webp"  alt="Academia e passeio do condomínio em Luanda, Angola" loading="lazy" /></div>
         </div>
       </div>
     </div>
