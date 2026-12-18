@@ -642,6 +642,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .e-item:nth-child(1) { grid-column: span 12; }
   .e-item:nth-child(2) { grid-column: span 6; }
   .e-item:nth-child(3) { grid-column: span 6; }
+  .ent-grid.g5 { grid-template-rows: 460px 380px 380px; }
+  .ent-grid.g5 .e-item:nth-child(n+4) { grid-column: span 6; }
   .ent-grid.g6 { grid-template-rows: 460px 380px 340px; }
   .ent-grid.g6 .e-item:nth-child(n+4) { grid-column: span 4; }
   .e-item img {
@@ -1773,6 +1775,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     /* Portfolio tablet — reduz alturas de linha */
     .port-grid { grid-template-rows: 300px 280px 280px 260px; }
     .ent-grid { grid-template-rows: 320px 260px; }
+    .ent-grid.g5 { grid-template-rows: 320px 260px 260px; }
     .ent-grid.g6 { grid-template-rows: 320px 260px 240px; }
   }
 
@@ -1794,6 +1797,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .ent-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
     .e-item:nth-child(1) { grid-column: span 2; aspect-ratio: 16/9; }
     .e-item:nth-child(2), .e-item:nth-child(3) { grid-column: span 1; aspect-ratio: 4/3; }
+    .ent-grid.g5 .e-item:nth-child(4),
+    .ent-grid.g5 .e-item:nth-child(5),
     .ent-grid.g6 .e-item:nth-child(4),
     .ent-grid.g6 .e-item:nth-child(5) { grid-column: span 1; aspect-ratio: 4/3; }
     .ent-grid.g6 .e-item:nth-child(6) { grid-column: span 2; aspect-ratio: 16/9; }
@@ -2063,10 +2068,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="ent-group">
         <div class="ent-loc"><strong>Catalão, Goiás</strong><span>Brasil</span></div>
-        <div class="ent-grid">
+        <div class="ent-grid g5">
           <div class="e-item"><img src="catalao-piscina.jpg" alt="Piscina ao pôr do sol, empreendimento em Catalão, Goiás" loading="lazy" /></div>
           <div class="e-item"><img src="catalao-varanda.jpg" alt="Área de lazer com vista para o lago, Catalão, Goiás" loading="lazy" /></div>
           <div class="e-item"><img src="catalao-aerea.jpg"   alt="Vista aérea do empreendimento, Catalão, Goiás" loading="lazy" /></div>
+          <div class="e-item"><img src="catalao-torre.webp"    alt="Fachada da torre ao entardecer, Catalão, Goiás" loading="lazy" /></div>
+          <div class="e-item"><img src="catalao-fachada.webp"  alt="Pavimento de acesso e fachada com ripado de madeira, Catalão, Goiás" loading="lazy" /></div>
         </div>
       </div>
 
