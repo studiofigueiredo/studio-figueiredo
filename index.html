@@ -1794,7 +1794,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .port-cta { flex-direction: column; align-items: flex-start; gap: 1rem; }
 
     .port-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
-    .ent-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .ent-grid,
+    .ent-grid.g5,
+    .ent-grid.g6 { grid-template-columns: 1fr 1fr; grid-template-rows: auto; grid-auto-rows: auto; }
     .e-item:nth-child(1) { grid-column: span 2; aspect-ratio: 16/9; }
     .e-item:nth-child(2), .e-item:nth-child(3) { grid-column: span 1; aspect-ratio: 4/3; }
     .ent-grid.g5 .e-item:nth-child(4),
@@ -2061,7 +2063,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section id="entregues">
     <div class="wrap">
       <div class="ent-head reveal">
-        <span class="label" style="color:var(--gold)">Entregues</span>
         <h2><span>Últimos empreendimentos</span> entregues.</h2>
         <p>Visualizações 3D desenvolvidas pelo Studio Figueiredo para empreendimentos no Brasil e em Angola.</p>
       </div>
