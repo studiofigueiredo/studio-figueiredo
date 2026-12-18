@@ -514,7 +514,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .port-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: 440px 400px 400px 360px;
+    grid-template-rows: 440px 400px 400px 360px 440px 400px;
     gap: 3px;
   }
 
@@ -527,6 +527,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .p-item:nth-child(6) { grid-column: span 4; }
   .p-item:nth-child(7) { grid-column: span 7; }
   .p-item:nth-child(8) { grid-column: span 5; }
+  .p-item:nth-child(9) { grid-column: span 12; }
+  .p-item:nth-child(10) { grid-column: span 6; }
+  .p-item:nth-child(11) { grid-column: span 6; }
 
   .p-item {
     overflow: hidden;
@@ -1682,7 +1685,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .footer-grid { grid-template-columns: 1fr 1fr; }
 
     /* Portfolio tablet — reduz alturas de linha */
-    .port-grid { grid-template-rows: 300px 280px 280px 260px; }
+    .port-grid { grid-template-rows: 300px 280px 280px 260px 300px 280px; }
   }
 
   @media (max-width: 768px) {
@@ -1707,9 +1710,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .p-item:nth-child(5),
     .p-item:nth-child(6),
     .p-item:nth-child(7),
-    .p-item:nth-child(8) {
+    .p-item:nth-child(8),
+    .p-item:nth-child(10),
+    .p-item:nth-child(11) {
       grid-column: span 1;
       aspect-ratio: 4/3;
+    }
+    .p-item:nth-child(9) {
+      grid-column: span 2;
+      aspect-ratio: 16/9;
     }
 
     .svc-head { grid-template-columns: 1fr; }
@@ -1942,6 +1951,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="p-item"><img src="banheiro.jpg"       alt="Banheiro" loading="lazy" /></div>
         <div class="p-item"><img src="quarto-infantil.jpg" alt="Quarto infantil" loading="lazy" /></div>
         <div class="p-item"><img src="fachada2.jpg"       alt="Fachada do empreendimento" loading="lazy" /></div>
+        <div class="p-item"><img src="catalao-varanda.jpg" alt="Área de lazer com vista para o lago, Catalão GO" loading="lazy" /></div>
+        <div class="p-item"><img src="catalao-piscina.jpg" alt="Piscina ao pôr do sol, Catalão GO" loading="lazy" /></div>
+        <div class="p-item"><img src="catalao-aerea.jpg"   alt="Vista aérea do empreendimento, Catalão GO" loading="lazy" /></div>
       </div>
 
       <div class="port-cta reveal">
