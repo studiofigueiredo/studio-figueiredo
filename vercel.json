@@ -1,1 +1,18 @@
-{  "cleanUrls": true}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/proposta",
+      "destination": "/renderizacao-3d-para-lancamentos-imobiliarios?utm_source=whatsapp&utm_medium=prospeccao&utm_campaign=janeiro2027",
+      "permanent": false
+    }
+  ]
+}
+
+
+
+
+
+
+
+
