@@ -1,6 +1,6 @@
 # Studio Figueiredo
 
-> Estúdio brasileiro de visualização arquitetônica para incorporadoras e construtoras. Renderização 3D ultra realista, animação arquitetônica e planta humanizada para vender empreendimentos na planta, antes do início da obra. Fundado e dirigido por Noemi Figueiredo, arquiteta com 15 anos de experiência no mercado imobiliário. Atendimento 100% remoto para todo o Brasil.
+> Estúdio brasileiro de visualização arquitetônica para incorporadoras e construtoras. Renderização 3D ultra realista, animação arquitetônica e planta humanizada para vender empreendimentos na planta, antes do início da obra. Fundado e dirigido por Noemi Figueiredo, arquiteta com 15 anos de experiência no mercado imobiliário. Atendimento 100% remoto.
 
 ## Serviços
 - Renderização 3D de fachadas, áreas comuns e interiores de lançamentos imobiliários

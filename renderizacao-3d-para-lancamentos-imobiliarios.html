@@ -1978,26 +1978,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
   /* ===== PÁGINA DE SERVIÇO ===== */
-  .sv-hero { padding: 9.5rem 0 0; }
-  .sv-hero h1 { font-size: clamp(1.9rem, 4.6vw, 3.2rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; max-width: 820px; margin: 1rem 0 1.2rem; }
-  .sv-hero p { color: rgba(255,255,255,0.72); font-size: 1.02rem; font-weight: 300; line-height: 1.75; max-width: 760px; margin-bottom: 1rem; }
-  .sv-band { position: relative; margin-top: 2.2rem; border: 1px solid rgba(255,255,255,0.08); }
-  .sv-band img { width: 100%; height: clamp(220px, 44vw, 460px); object-fit: cover; display: block; }
-  .sv-band .sv-axis { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255,255,255,0.22); }
-  .sv-band .sv-esc { position: absolute; top: 12px; right: 16px; font-size: 0.62rem; letter-spacing: 0.22em; color: rgba(255,255,255,0.85); }
   .sv-cota { position: absolute; left: 16px; right: 16px; bottom: 12px; display: flex; align-items: center; gap: 10px; color: #fff; font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; }
   .sv-cota::before, .sv-cota::after { content: ""; height: 1px; background: rgba(255,255,255,0.45); flex: 1; }
   .sv-cota i { width: 6px; height: 6px; border: 1px solid var(--gold); border-radius: 50%; flex: none; background: rgba(8,8,8,0.45); }
-  .sv-facts { display: flex; border: 1px solid rgba(255,255,255,0.08); border-top: none; }
-  .sv-fact { flex: 1; text-align: center; padding: 1.1rem 0.5rem; }
-  .sv-fact + .sv-fact { border-left: 1px solid rgba(255,255,255,0.06); }
-  .sv-fact b { display: block; font-size: 1.35rem; color: var(--gold); letter-spacing: -0.01em; }
-  .sv-fact span { font-size: 0.68rem; color: rgba(255,255,255,0.5); font-weight: 300; }
-  .sv-sec { padding: 4.2rem 0 0; }
-  .sv-sec h2 { font-size: clamp(1.35rem, 3vw, 1.9rem); font-weight: 700; letter-spacing: -0.015em; margin: 0.8rem 0 1rem; }
-  .sv-sec p { color: rgba(255,255,255,0.7); font-weight: 300; line-height: 1.75; max-width: 780px; margin-bottom: 0.9rem; }
-  .sv-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0.4rem 0 1rem; }
-  .sv-chip { font-size: 0.78rem; border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 0.45rem 0.95rem; color: rgba(255,255,255,0.85); }
   .sv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 0.6rem; }
   @media (max-width: 900px) { .sv-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .sv-grid { grid-template-columns: 1fr; } }
@@ -2014,15 +1997,37 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .sv-card .sv-planta img { object-fit: contain; padding: 4px 0 24px; }
   .sv-card h3 { font-size: 0.98rem; font-weight: 600; margin-bottom: 0.45rem; }
   .sv-card p { font-size: 0.83rem; color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.65; }
-  .sv-steps { margin-top: 0.4rem; }
-  .sv-step { display: flex; gap: 1.1rem; padding: 0.95rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); align-items: baseline; }
-  .sv-step:last-child { border-bottom: none; }
-  .sv-step .n { font-size: 1.15rem; font-weight: 700; color: var(--gold); min-width: 2rem; }
-  .sv-step p { margin: 0; }
-  .sv-step b { color: #fff; font-weight: 600; }
-  .sv-cta { text-align: center; padding: 4.5rem 0 5rem; }
-  .sv-cta h2 { font-size: clamp(1.4rem, 3.2vw, 2rem); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 0.8rem; }
-  .sv-cta p { color: rgba(255,255,255,0.65); font-weight: 300; margin-bottom: 1.6rem; }
+
+  /* Pagina de servico: mesmo padrao visual da home */
+  #hero.sv-top { background-image: url('fachada2.webp'); }
+  .sv-block { padding: 100px 0; }
+  .sv-light { background: var(--white); color: var(--black); }
+  .sv-dark { background: var(--black); }
+  .sv-join { padding-top: 0; }
+  .sv-h2 { font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.08; margin: 0.9rem 0 2rem; }
+  .sv-h2 span { font-weight: 100; color: rgba(255,255,255,0.4); }
+  .sv-light .sv-h2 span { color: var(--gray-mid); }
+  .sv-h2-sm { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+  .sv-block p { color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.75; max-width: 780px; }
+  .sv-light p { color: var(--gray-text); }
+  .sv-block p.sv-lead { font-size: 1.15rem; margin-bottom: 3rem; }
+  .sv-facts { display: grid; grid-template-columns: 1fr 1.6fr 1fr; border-top: 1px solid rgba(0,0,0,0.1); border-bottom: 1px solid rgba(0,0,0,0.1); }
+  .sv-fact { text-align: center; padding: 1.8rem 0.75rem; }
+  .sv-fact + .sv-fact { border-left: 1px solid rgba(0,0,0,0.08); }
+  .sv-fact b { display: block; font-size: 1.7rem; font-weight: 800; letter-spacing: -0.02em; }
+  .sv-fact span { font-size: 0.75rem; color: var(--gray-text); font-weight: 300; }
+  .sv-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 1.5rem; }
+  .sv-chip { font-size: 0.78rem; border: 1px solid rgba(0,0,0,0.18); padding: 0.55rem 1rem; }
+  .sv-two { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .sv-cta { text-align: center; padding: 100px 0; }
+  .sv-cta p { color: var(--gray-text); font-weight: 300; margin-bottom: 1.8rem; }
+  @media (max-width: 768px) {
+    .sv-block, .sv-cta { padding: 72px 0; }
+    .sv-join { padding-top: 0; }
+    .sv-two, .sv-facts { grid-template-columns: 1fr; }
+    .sv-two { gap: 3rem; }
+    .sv-fact + .sv-fact { border-left: none; border-top: 1px solid rgba(0,0,0,0.08); }
+  }
   </style>
 </head>
 <body>
@@ -2083,43 +2088,61 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
   <!-- ======================== PÁGINA DE SERVIÇO ======================== -->
-  <section class="sv-hero">
+  <section id="hero" class="sv-top">
+    <div class="hero-overlay"></div>
+    <div class="hero-line"></div>
     <div class="wrap">
-      <span class="label reveal">Serviço · Studio Figueiredo</span>
-      <h1 class="reveal">Renderização 3D para lançamentos imobiliários</h1>
-      <p class="reveal">É com a imagem que o incorporador vende um prédio que ainda não existe. No mercado, esse trabalho também é conhecido como maquete eletrônica.</p>
-      <p class="reveal">O Studio Figueiredo produz renderização 3D, animação e plantas humanizadas para incorporadoras e construtoras. A direção é de uma arquiteta com 15 anos dentro de incorporadoras, da viabilidade à entrega da obra.</p>
-      <div class="sv-band reveal">
-        <img src="fachada2.webp" alt="Renderização 3D de fachada de empreendimento residencial ao entardecer" fetchpriority="high" />
-        <span class="sv-axis" style="left:12px"></span><span class="sv-axis" style="right:12px"></span>
-        <div class="sv-cota"><i></i>Fachada · Vista principal<i></i></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="label">Serviço · Studio Figueiredo</span>
+        </div>
+        <span class="hero-badge">Para incorporadoras e construtoras</span>
+        <h1 class="hero-h1">
+          <span class="l1">Renderização 3D para </span>
+          <span class="l2">lançamentos </span>
+          <span class="l3">imobiliários.</span>
+        </h1>
+        <p class="hero-sub">É com a imagem que o incorporador vende um prédio que ainda não existe. No mercado, esse trabalho também é conhecido como maquete eletrônica.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5514991515454?text=Ol%C3%A1%2C+vim+pelo+site+e+quero+saber+sobre+renderiza%C3%A7%C3%A3o+3D+para+meu+lan%C3%A7amento" target="_blank" rel="noopener" class="btn-wa">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.107.548 4.09 1.509 5.813L.057 23.625a.75.75 0 0 0 .918.918l5.812-1.452A11.93 11.93 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.726 9.726 0 0 1-4.966-1.361l-.356-.212-3.695.922.937-3.616-.232-.373A9.718 9.718 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+            Falar pelo WhatsApp
+          </a>
+          <a href="/#portfolio" class="btn-ghost">Ver portfólio</a>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <section class="sv-block sv-light">
+    <div class="wrap">
+      <p class="sv-lead reveal">O Studio Figueiredo produz renderização 3D, animação e plantas humanizadas para incorporadoras e construtoras. A direção é de uma arquiteta com 15 anos dentro de incorporadoras, da viabilidade à entrega da obra.</p>
       <div class="sv-facts reveal">
         <div class="sv-fact"><b>15 anos</b><span>dentro de incorporadoras</span></div>
-        <div class="sv-fact"><b>2 países</b><span>Brasil e Angola</span></div>
+        <div class="sv-fact"><b>Nacional e internacional</b><span>projetos no Brasil e no exterior</span></div>
         <div class="sv-fact"><b>1 dia útil</b><span>para a sua proposta</span></div>
       </div>
     </div>
   </section>
 
-  <section class="sv-sec">
+  <section class="sv-block sv-light sv-join">
     <div class="wrap">
       <span class="label reveal">Para quem é</span>
-      <h2 class="reveal">Feito para quem lança e precisa vender</h2>
+      <h2 class="sv-h2 reveal"><span>Feito para quem lança</span><br>e precisa vender.</h2>
       <div class="sv-chips reveal">
         <span class="sv-chip">Incorporadoras e construtoras pequenas e médias</span>
         <span class="sv-chip">Lançamento em aprovação, pré-lançamento ou em vendas</span>
         <span class="sv-chip">Captação de investidores</span>
-        <span class="sv-chip">Atendimento 100% remoto, Brasil inteiro</span>
+        <span class="sv-chip">Atendimento 100% remoto</span>
       </div>
       <p class="reveal">Não é o serviço indicado para quem busca apenas a imagem isolada mais barata, sem leitura do projeto. O trabalho começa antes da primeira câmera.</p>
     </div>
   </section>
 
-  <section class="sv-sec">
+  <section class="sv-block sv-dark">
     <div class="wrap">
       <span class="label reveal">O que está incluído</span>
-      <h2 class="reveal">O pacote completo do lançamento</h2>
+      <h2 class="sv-h2 reveal"><span>O pacote completo</span><br>do lançamento.</h2>
       <div class="sv-grid">
         <div class="sv-card reveal">
           <div class="sv-ph"><img src="fachada1.webp" alt="Renderização 3D de fachada de empreendimento residencial" loading="lazy" /><div class="sv-cota"><i></i>Fachada · Vista principal<i></i></div></div>
@@ -2149,41 +2172,120 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
-  <section class="sv-sec">
+  <section id="processo">
     <div class="wrap">
-      <span class="label reveal">Como funciona</span>
-      <h2 class="reveal">Do projeto à entrega, em seis etapas</h2>
-      <div class="sv-steps">
-        <div class="sv-step reveal"><span class="n">01</span><p><b>Análise do projeto.</b> Você envia planta, memorial e referências. Antes de conversar, leio o projeto como arquiteta de incorporadora: volumetria, posicionamento e o que precisa aparecer para convencer quem vai comprar.</p></div>
-        <div class="sv-step reveal"><span class="n">02</span><p><b>Briefing e proposta.</b> Uma conversa de 30 minutos por vídeo ou um formulário de briefing por e-mail. A proposta nomeia cada câmera e chega em até 1 dia útil após o recebimento da solicitação e dos projetos.</p></div>
-        <div class="sv-step reveal"><span class="n">03</span><p><b>Contrato e início.</b> Nada começa sem escopo alinhado, contrato assinado e primeira parcela confirmada. Qualquer mudança de escopo é conversada antes.</p></div>
-        <div class="sv-step reveal"><span class="n">04</span><p><b>Produção.</b> 3ds Max, Corona Render e pós-produção manual. A primeira entrega apresenta opções de atmosfera e você recebe uma atualização toda semana.</p></div>
-        <div class="sv-step reveal"><span class="n">05</span><p><b>Revisão.</b> Duas rodadas incluídas, consolidadas em plataforma, com cada solicitação registrada. O que surgir fora do escopo é conversado antes de qualquer custo extra.</p></div>
-        <div class="sv-step reveal"><span class="n">06</span><p><b>Entrega.</b> Arquivos em alta resolução, organizados por canal: stand de vendas, campanha digital, redes sociais e diretoria. Tudo em nuvem, com guia de uso.</p></div>
+      <div class="proc-intro reveal">
+        <span class="label">Como funciona</span>
+        <h2 style="margin-top:1.1rem">Do projeto à entrega, <span>em seis etapas.</span></h2>
+      </div>
+
+      <div class="proc-layout">
+
+        <div class="proc-steps">
+
+          <div class="ps reveal">
+            <div class="ps-num">01</div>
+            <div class="ps-body">
+              <span class="ps-tag">Antes de qualquer reunião</span>
+              <h4>Análise do projeto</h4>
+              <p>Você envia planta, memorial e referências. Antes de conversar, leio o projeto como arquiteta de incorporadora: volumetria, posicionamento e o que precisa aparecer para convencer quem vai comprar.</p>
+            </div>
+          </div>
+
+          <div class="ps reveal reveal-d1">
+            <div class="ps-num">02</div>
+            <div class="ps-body">
+              <span class="ps-tag">Diagnóstico e escopo</span>
+              <h4>Briefing e proposta</h4>
+              <p>Uma conversa de 30 minutos por vídeo ou um formulário de briefing por e-mail. A proposta nomeia cada câmera e chega em até 1 dia útil após o recebimento da solicitação e dos projetos.</p>
+            </div>
+          </div>
+
+          <div class="ps reveal reveal-d2">
+            <div class="ps-num">03</div>
+            <div class="ps-body">
+              <span class="ps-tag">Trava de início</span>
+              <h4>Contrato e início</h4>
+              <p>Nada começa sem escopo alinhado, contrato assinado e primeira parcela confirmada. Qualquer mudança de escopo é conversada antes.</p>
+            </div>
+          </div>
+
+          <div class="ps reveal reveal-d3">
+            <div class="ps-num">04</div>
+            <div class="ps-body">
+              <span class="ps-tag">Produção</span>
+              <h4>Produção</h4>
+              <p>3ds Max, Corona Render e pós-produção manual. A primeira entrega apresenta opções de atmosfera e você recebe uma atualização toda semana.</p>
+            </div>
+          </div>
+
+          <div class="ps reveal">
+            <div class="ps-num">05</div>
+            <div class="ps-body">
+              <span class="ps-tag">Duas rodadas incluídas</span>
+              <h4>Revisão</h4>
+              <p>Duas rodadas incluídas, consolidadas em plataforma, com cada solicitação registrada. O que surgir fora do escopo é conversado antes de qualquer custo extra.</p>
+            </div>
+          </div>
+
+          <div class="ps reveal reveal-d1">
+            <div class="ps-num">06</div>
+            <div class="ps-body">
+              <span class="ps-tag">Alta resolução, organizado por uso</span>
+              <h4>Entrega</h4>
+              <p>Arquivos em alta resolução, organizados por canal: stand de vendas, campanha digital, redes sociais e diretoria. Tudo em nuvem, com guia de uso.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="proc-promise reveal reveal-d1">
+          <!-- TODO: substituir por depoimento real de cliente quando disponível -->
+          <div class="pp-quote">
+            <span class="label" style="margin-bottom:0.85rem">Nossa filosofia</span>
+            <blockquote>Incorporadoras usam nossas imagens para vender antes da obra começar. Precisão não é promessa. É entrega.</blockquote>
+            <cite>Noemi Figueiredo · Arquiteta e fundadora</cite>
+          </div>
+          <div class="pp-pillar">
+            <strong>Prazo definido antes de começar</strong>
+            <span>Confirmado na proposta, não depois do problema aparecer</span>
+          </div>
+          <div class="pp-pillar" style="border-bottom:1px solid rgba(255,255,255,0.04); margin-bottom:2rem;">
+            <strong>Comunicação direta</strong>
+            <span>Com quem faz o trabalho. Sem intermediários.</span>
+          </div>
+          <a href="https://wa.me/5514991515454?text=Ol%C3%A1%2C+quero+saber+mais+sobre+o+processo+de+trabalho" target="_blank" rel="noopener" class="btn-wa" style="width:100%; justify-content:center; display:flex;">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.107.548 4.09 1.509 5.813L.057 23.625a.75.75 0 0 0 .918.918l5.812-1.452A11.93 11.93 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.726 9.726 0 0 1-4.966-1.361l-.356-.212-3.695.922.937-3.616-.232-.373A9.718 9.718 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+            Falar com a Noemi
+          </a>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="sv-sec">
-    <div class="wrap">
-      <span class="label reveal">Prazos e revisões</span>
-      <h2 class="reveal">Cronograma a partir da sua data de lançamento</h2>
-      <p class="reveal">O cronograma é calculado a partir da data do seu lançamento e entra na proposta, antes de qualquer compromisso. O processo trabalha com prévias aprovadas em cada etapa e duas rodadas de revisão incluídas, para o material acompanhar o ritmo comercial do empreendimento, e não o contrário.</p>
+  <section class="sv-block sv-light">
+    <div class="wrap sv-two">
+      <div>
+        <span class="label reveal">Prazos e revisões</span>
+        <h2 class="sv-h2 sv-h2-sm reveal"><span>Cronograma a partir da</span><br>sua data de lançamento.</h2>
+        <p class="reveal">O cronograma é calculado a partir da data do seu lançamento e entra na proposta, antes de qualquer compromisso. O processo trabalha com prévias aprovadas em cada etapa e duas rodadas de revisão incluídas, para o material acompanhar o ritmo comercial do empreendimento, e não o contrário.</p>
+      </div>
+      <div>
+        <span class="label reveal">Quanto custa</span>
+        <h2 class="sv-h2 sv-h2-sm reveal"><span>Valor fechado na proposta,</span><br>sem tabela genérica.</h2>
+        <p class="reveal">O valor é definido pelo número de câmeras, pela complexidade do projeto e pelo prazo. A proposta detalha cada item, com escopo e valor fechados, antes de qualquer compromisso. Não trabalho com tabela genérica porque lançamento nenhum é genérico: o que define o investimento é o que o seu empreendimento precisa provar para vender.</p>
+      </div>
     </div>
   </section>
 
-  <section class="sv-sec">
+  <section id="faq">
     <div class="wrap">
-      <span class="label reveal">Quanto custa</span>
-      <h2 class="reveal">Valor fechado na proposta, sem tabela genérica</h2>
-      <p class="reveal">O valor é definido pelo número de câmeras, pela complexidade do projeto e pelo prazo. A proposta detalha cada item, com escopo e valor fechados, antes de qualquer compromisso. Não trabalho com tabela genérica porque lançamento nenhum é genérico: o que define o investimento é o que o seu empreendimento precisa provar para vender.</p>
-    </div>
-  </section>
-
-  <section class="sv-sec" id="faq">
-    <div class="wrap">
-      <span class="label reveal">Perguntas frequentes</span>
-      <h2 class="reveal">Antes de pedir a proposta</h2>
+      <div class="faq-intro reveal">
+        <span class="label">Perguntas frequentes</span>
+        <h2>Antes de pedir <span>a proposta.</span></h2>
+      </div>
+      <div class="faq-list">
         <div class="faq-item reveal">
           <div class="faq-header">
             <span class="faq-question">Vocês atendem incorporadoras de qual porte?</span>
@@ -2226,12 +2328,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <div class="faq-body"><p class="faq-answer">Porque a imagem de lançamento erra quando quem produz não conhece o outro lado: a viabilidade, a aprovação, a venda e a entrega. Aqui, cada câmera é decidida por quem já respondeu por essas etapas, e isso aparece no resultado: menos retrabalho, menos imagem bonita que não vende, e material que o seu comercial usa sem precisar explicar.</p></div>
         </div>
+      </div>
     </div>
   </section>
 
-  <section class="sv-cta">
+  <section class="sv-cta sv-light">
     <div class="wrap">
-      <h2 class="reveal">Seu lançamento merece ser visto antes de existir.</h2>
+      <h2 class="sv-h2 reveal"><span>Seu lançamento merece ser visto</span><br>antes de existir.</h2>
       <p class="reveal">Envie o projeto e receba a proposta em até 1 dia útil após o recebimento da solicitação e dos projetos.</p>
       <a href="https://wa.me/5514991515454?text=Ol%C3%A1%2C+vim+pelo+site+e+quero+saber+sobre+renderiza%C3%A7%C3%A3o+3D+para+meu+lan%C3%A7amento" target="_blank" rel="noopener" class="btn-wa reveal"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.107.548 4.09 1.509 5.813L.057 23.625a.75.75 0 0 0 .918.918l5.812-1.452A11.93 11.93 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.726 9.726 0 0 1-4.966-1.361l-.356-.212-3.695.922.937-3.616-.232-.373A9.718 9.718 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg> Conversar no WhatsApp</a>
     </div>
