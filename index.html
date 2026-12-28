@@ -859,6 +859,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     padding-top: 1.5rem;
   }
 
+  .svc-more { display: inline-block; margin-top: 0.8rem; font-size: 0.8rem; font-weight: 600; color: var(--gold); text-decoration: underline; text-underline-offset: 4px; }
   .svc-desc {
     font-size: 0.84rem;
     color: var(--gray-text);
@@ -2200,6 +2201,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <div class="svc-body"><div class="svc-body-inner">
             <p class="svc-desc">Imagens fotorrealistas de fachada, ambientes internos e áreas comuns. Produzidas com leitura completa do projeto para representar com fidelidade o que será construído. Cada câmera é configurada para o material onde vai ser aplicada: outdoor, digital, estande de vendas.</p>
+            <a class="svc-more" href="/renderizacao-3d-para-lancamentos-imobiliarios">Saiba mais sobre renderização 3D para lançamentos</a>
           </div></div>
         </div>
 
@@ -2895,7 +2897,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       if (msg)  texto += '\nMensagem: ' + msg;
 
       const url = 'https://wa.me/5514991515454?text=' + encodeURIComponent(texto);
-      window.open(url, '_blank');
+      const link = document.createElement('a');
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = 'Formulário do site';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
 
       const btn = document.getElementById('submitBtn');
       const original = btn.innerHTML;

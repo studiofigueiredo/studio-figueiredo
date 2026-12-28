@@ -12,7 +12,7 @@
 ## Como funciona
 Processo em 6 etapas: análise do projeto, briefing e proposta com câmeras nomeadas, contrato, produção (3ds Max e Corona Render), duas rodadas de revisão incluídas e entrega em alta resolução organizada por canal de uso (stand de vendas, campanha digital, redes sociais, diretoria). Atualização de andamento toda semana, sem o cliente precisar cobrar.
 
-## Projetos entregues
+## Visualizações 3D desenvolvidas
 - Empreendimento residencial em Catalão, Goiás (fachada, áreas comuns, piscina, vista aérea)
 - Condomínio residencial em Luanda, Angola (fachadas, piscinas, áreas de lazer)
 

@@ -100,7 +100,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Como funciona o atendimento sendo 100% remoto?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Projeto, prévias, aprovações e entregas acontecem por escrito e em arquivo, com registro de cada decisão. O Studio já entregou projetos em outro estado e em outro país nesse formato, sem uma única reunião presencial."
+        "text": "O briefing é uma conversa de 30 minutos por vídeo ou um formulário enviado por e-mail. As revisões ficam registradas em plataforma e os arquivos são entregues em nuvem. O Studio já atendeu projetos em outro estado e em outro país nesse formato, sem reunião presencial."
       }
     },
     {
@@ -2006,6 +2006,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .sv-card img { width: 100%; height: 190px; object-fit: cover; display: block; }
   .sv-card .sv-cota { bottom: 8px; left: 10px; right: 10px; font-size: 0.56rem; }
   .sv-card .sv-cb { padding: 1rem 1.1rem 1.2rem; }
+  .sv-card .sv-ph img, .sv-card .sv-ph video { width: 100%; height: 260px; display: block; }
+  .sv-card .sv-ph video { object-fit: cover; object-position: center 45%; }
+  .sv-card .sv-ph::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: linear-gradient(transparent, rgba(0,0,0,0.7)); pointer-events: none; }
+  .sv-card .sv-cota { z-index: 1; }
+  .sv-card .sv-planta { background: #c4c4c4; }
+  .sv-card .sv-planta img { object-fit: contain; padding: 4px 0 24px; }
   .sv-card h3 { font-size: 0.98rem; font-weight: 600; margin-bottom: 0.45rem; }
   .sv-card p { font-size: 0.83rem; color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.65; }
   .sv-steps { margin-top: 0.4rem; }
@@ -2081,8 +2087,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="wrap">
       <span class="label reveal">Serviço · Studio Figueiredo</span>
       <h1 class="reveal">Renderização 3D para lançamentos imobiliários</h1>
-      <p class="reveal">Imagem de lançamento não é enfeite de folder. É a ferramenta com que o incorporador vende um prédio que ainda não existe, para um comprador que precisa acreditar nele. No mercado, esse trabalho também é conhecido como maquete eletrônica; aqui, ele vem com a leitura de projeto de quem já lançou.</p>
-      <p class="reveal">O Studio Figueiredo produz renderização 3D, animação e plantas humanizadas para incorporadoras e construtoras, com direção de uma arquiteta que passou 15 anos dentro de incorporadoras: estudando viabilidade, desenvolvendo produto, aprovando projeto e entregando obra. Quem lê o seu projeto aqui não é um operador de software. É alguém que já esteve na sua cadeira e sabe o que cada imagem precisa provar.</p>
+      <p class="reveal">É com a imagem que o incorporador vende um prédio que ainda não existe. No mercado, esse trabalho também é conhecido como maquete eletrônica.</p>
+      <p class="reveal">O Studio Figueiredo produz renderização 3D, animação e plantas humanizadas para incorporadoras e construtoras. A direção é de uma arquiteta com 15 anos dentro de incorporadoras, da viabilidade à entrega da obra.</p>
       <div class="sv-band reveal">
         <img src="fachada2.webp" alt="Renderização 3D de fachada de empreendimento residencial ao entardecer" fetchpriority="high" />
         <span class="sv-axis" style="left:12px"></span><span class="sv-axis" style="right:12px"></span>
@@ -2090,7 +2096,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="sv-facts reveal">
         <div class="sv-fact"><b>15 anos</b><span>dentro de incorporadoras</span></div>
-        <div class="sv-fact"><b>2 países</b><span>projetos entregues</span></div>
+        <div class="sv-fact"><b>2 países</b><span>Brasil e Angola</span></div>
         <div class="sv-fact"><b>1 dia útil</b><span>para a sua proposta</span></div>
       </div>
     </div>
@@ -2128,15 +2134,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="sv-cb"><h3>Decorados e unidades</h3><p>O apartamento decorado que vende a planta: mobiliário em escala real, luz de moradia de verdade e o cuidado de não prometer em imagem o que a unidade não entrega.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="planta-humanizada.webp" alt="Planta humanizada de apartamento de dois quartos com mobiliário" loading="lazy" /><div class="sv-cota"><i></i>Planta humanizada<i></i></div></div>
+          <div class="sv-ph sv-planta"><img src="planta-humanizada.webp" alt="Planta humanizada de apartamento de dois quartos com mobiliário" loading="lazy" /><div class="sv-cota"><i></i>Planta humanizada<i></i></div></div>
           <div class="sv-cb"><h3>Plantas humanizadas</h3><p>A planta que o comprador leigo entende em cinco segundos, com mobiliário, uso de cada ambiente e leitura imediata de tamanho.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="estar2.webp" alt="Imagem de animação arquitetônica de interior de apartamento" loading="lazy" /><div class="sv-cota"><i></i>Percurso · Animação<i></i></div></div>
+          <div class="sv-ph"><video class="sv-video" muted loop playsinline preload="none" poster="animacao-humanizada-01-poster.jpg" aria-label="Animação arquitetônica de apartamento do Studio Figueiredo"><source src="animacao-humanizada-01.webm" type="video/webm" /><source src="animacao-humanizada-01.mp4" type="video/mp4" /></video><div class="sv-cota"><i></i>Percurso · Animação<i></i></div></div>
           <div class="sv-cb"><h3>Animação arquitetônica</h3><p>O percurso pelo empreendimento em movimento, para stand, redes sociais e apresentações em que uma imagem parada não segura a atenção.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="catalao-aerea.webp" alt="Renderização 3D aérea de empreendimento entregue em Catalão, Goiás" loading="lazy" /><div class="sv-cota"><i></i>Vista aérea<i></i></div></div>
+          <div class="sv-ph"><img src="catalao-aerea.webp" alt="Visualização 3D aérea de empreendimento em Catalão, Goiás" loading="lazy" /><div class="sv-cota"><i></i>Vista aérea<i></i></div></div>
           <div class="sv-cb"><h3>Imagens para captação de investidores</h3><p>Material de apresentação para quem decide pelo número e pela confiança: o empreendimento apresentado com a solidez que uma rodada de captação exige.</p></div>
         </div>
       </div>
@@ -2146,13 +2152,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="sv-sec">
     <div class="wrap">
       <span class="label reveal">Como funciona</span>
-      <h2 class="reveal">Do projeto à entrega, em cinco passos</h2>
+      <h2 class="reveal">Do projeto à entrega, em seis etapas</h2>
       <div class="sv-steps">
-        <div class="sv-step reveal"><span class="n">01</span><p><b>Leitura do projeto.</b> Recebo o projeto e leio como arquiteta de incorporadora: implantação, plantas, fachada, público e momento do lançamento. É dessa leitura que nascem as câmeras, não de um pacote fechado.</p></div>
-        <div class="sv-step reveal"><span class="n">02</span><p><b>Proposta.</b> Em até 1 dia útil após o recebimento da solicitação e dos projetos, você recebe escopo, cronograma e valor fechados.</p></div>
-        <div class="sv-step reveal"><span class="n">03</span><p><b>Modelagem e prévias.</b> Cada imagem nasce em prévia para a sua aprovação antes do render final. Nenhuma imagem chega ao fim errada por falta de conferência no caminho.</p></div>
-        <div class="sv-step reveal"><span class="n">04</span><p><b>Ajustes.</b> Duas rodadas de revisão incluídas, sobre as prévias aprovadas.</p></div>
-        <div class="sv-step reveal"><span class="n">05</span><p><b>Entrega final.</b> Arquivos em alta resolução, prontos para folder, stand, site e anúncios.</p></div>
+        <div class="sv-step reveal"><span class="n">01</span><p><b>Análise do projeto.</b> Você envia planta, memorial e referências. Antes de conversar, leio o projeto como arquiteta de incorporadora: volumetria, posicionamento e o que precisa aparecer para convencer quem vai comprar.</p></div>
+        <div class="sv-step reveal"><span class="n">02</span><p><b>Briefing e proposta.</b> Uma conversa de 30 minutos por vídeo ou um formulário de briefing por e-mail. A proposta nomeia cada câmera e chega em até 1 dia útil após o recebimento da solicitação e dos projetos.</p></div>
+        <div class="sv-step reveal"><span class="n">03</span><p><b>Contrato e início.</b> Nada começa sem escopo alinhado, contrato assinado e primeira parcela confirmada. Qualquer mudança de escopo é conversada antes.</p></div>
+        <div class="sv-step reveal"><span class="n">04</span><p><b>Produção.</b> 3ds Max, Corona Render e pós-produção manual. A primeira entrega apresenta opções de atmosfera e você recebe uma atualização toda semana.</p></div>
+        <div class="sv-step reveal"><span class="n">05</span><p><b>Revisão.</b> Duas rodadas incluídas, consolidadas em plataforma, com cada solicitação registrada. O que surgir fora do escopo é conversado antes de qualquer custo extra.</p></div>
+        <div class="sv-step reveal"><span class="n">06</span><p><b>Entrega.</b> Arquivos em alta resolução, organizados por canal: stand de vendas, campanha digital, redes sociais e diretoria. Tudo em nuvem, com guia de uso.</p></div>
       </div>
     </div>
   </section>
@@ -2210,7 +2217,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <span class="faq-question">Como funciona o atendimento sendo 100% remoto?</span>
             <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><line x1="6.5" y1="1" x2="6.5" y2="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="1" y1="6.5" x2="12" y2="6.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
           </div>
-          <div class="faq-body"><p class="faq-answer">Projeto, prévias, aprovações e entregas acontecem por escrito e em arquivo, com registro de cada decisão. O Studio já entregou projetos em outro estado e em outro país nesse formato, sem uma única reunião presencial.</p></div>
+          <div class="faq-body"><p class="faq-answer">O briefing é uma conversa de 30 minutos por vídeo ou um formulário enviado por e-mail. As revisões ficam registradas em plataforma e os arquivos são entregues em nuvem. O Studio já atendeu projetos em outro estado e em outro país nesse formato, sem reunião presencial.</p></div>
         </div>
         <div class="faq-item reveal">
           <div class="faq-header">
@@ -2314,6 +2321,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       });
     }, { threshold: 0.08 });
     revealEls.forEach(el => revealObs.observe(el));
+
+    // Video do card de animacao: toca quando aparece na tela
+    const svVid = document.querySelector('.sv-video');
+    if (svVid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([en]) => {
+        if (en.isIntersecting) svVid.play().catch(() => {}); else svVid.pause();
+      }, { threshold: 0.3 }).observe(svVid);
+    }
 
     // Lightbox
     const lb    = document.getElementById('lightbox');
