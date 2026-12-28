@@ -1991,10 +1991,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .sv-card .sv-cb { padding: 1rem 1.1rem 1.2rem; }
   .sv-card .sv-ph img, .sv-card .sv-ph video { width: 100%; height: 260px; display: block; }
   .sv-card .sv-ph video { object-fit: cover; object-position: center 45%; }
-  .sv-card .sv-ph::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: linear-gradient(transparent, rgba(0,0,0,0.7)); pointer-events: none; }
   .sv-card .sv-cota { z-index: 1; }
   .sv-card .sv-planta { background: #c4c4c4; }
-  .sv-card .sv-planta img { object-fit: contain; padding: 4px 0 24px; }
+  .sv-card .sv-planta img { object-fit: contain; padding: 4px 0; }
   .sv-card h3 { font-size: 0.98rem; font-weight: 600; margin-bottom: 0.45rem; }
   .sv-card p { font-size: 0.83rem; color: rgba(255,255,255,0.6); font-weight: 300; line-height: 1.65; }
 
@@ -2148,27 +2147,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 class="sv-h2 reveal"><span>O pacote completo</span><br>do lançamento.</h2>
       <div class="sv-grid">
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="fachada1.webp" alt="Renderização 3D de fachada de empreendimento residencial" loading="lazy" /><div class="sv-cota"><i></i>Fachada · Vista principal<i></i></div></div>
+          <div class="sv-ph"><img src="fachada1.webp" alt="Renderização 3D de fachada de empreendimento residencial" loading="lazy" /></div>
           <div class="sv-cb"><h3>Fachada e implantação</h3><p>A primeira imagem do lançamento, a que vai para o outdoor, o stand e a capa do material. Mostra o melhor ângulo do prédio, com o entorno no lugar certo, sem disputar atenção.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="piscina.webp" alt="Renderização 3D de área de lazer com piscina de empreendimento" loading="lazy" /><div class="sv-cota"><i></i>Área de lazer<i></i></div></div>
+          <div class="sv-ph"><img src="piscina.webp" alt="Renderização 3D de área de lazer com piscina de empreendimento" loading="lazy" /></div>
           <div class="sv-cb"><h3>Áreas comuns e de lazer</h3><p>Piscina, salão, academia, espaços que o comprador compara entre empreendimentos. Imagens em que o comprador se imagina usando o espaço.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="estar1.webp" alt="Renderização 3D de sala de estar de apartamento decorado" loading="lazy" /><div class="sv-cota"><i></i>Decorado · Sala de estar<i></i></div></div>
+          <div class="sv-ph"><img src="estar1.webp" alt="Renderização 3D de sala de estar de apartamento decorado" loading="lazy" /></div>
           <div class="sv-cb"><h3>Decorados e unidades</h3><p>O apartamento decorado que vende a planta: mobiliário em escala real, luz de moradia de verdade e o cuidado de não prometer em imagem o que a unidade não entrega.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph sv-planta"><img src="planta-humanizada.webp" alt="Planta humanizada de apartamento de dois quartos com mobiliário" loading="lazy" /><div class="sv-cota"><i></i>Planta humanizada<i></i></div></div>
+          <div class="sv-ph sv-planta"><img src="planta-humanizada.webp" alt="Planta humanizada de apartamento de dois quartos com mobiliário" loading="lazy" /></div>
           <div class="sv-cb"><h3>Plantas humanizadas</h3><p>A planta que o comprador leigo entende em cinco segundos, com mobiliário, uso de cada ambiente e leitura imediata de tamanho.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><video class="sv-video" muted loop playsinline preload="none" poster="animacao-humanizada-01-poster.jpg" aria-label="Animação arquitetônica de apartamento do Studio Figueiredo"><source src="animacao-humanizada-01.webm" type="video/webm" /><source src="animacao-humanizada-01.mp4" type="video/mp4" /></video><div class="sv-cota"><i></i>Percurso · Animação<i></i></div></div>
+          <div class="sv-ph"><video class="sv-video" muted loop playsinline preload="none" poster="animacao-humanizada-01-poster.jpg" aria-label="Animação arquitetônica de apartamento do Studio Figueiredo"><source src="animacao-humanizada-01.webm" type="video/webm" /><source src="animacao-humanizada-01.mp4" type="video/mp4" /></video></div>
           <div class="sv-cb"><h3>Animação arquitetônica</h3><p>O percurso pelo empreendimento em movimento, para stand, redes sociais e apresentações em que uma imagem parada não segura a atenção.</p></div>
         </div>
         <div class="sv-card reveal">
-          <div class="sv-ph"><img src="catalao-aerea.webp" alt="Visualização 3D aérea de empreendimento em Catalão, Goiás" loading="lazy" /><div class="sv-cota"><i></i>Vista aérea<i></i></div></div>
+          <div class="sv-ph"><img src="catalao-aerea.webp" alt="Visualização 3D aérea de empreendimento em Catalão, Goiás" loading="lazy" /></div>
           <div class="sv-cb"><h3>Imagens para captação de investidores</h3><p>Imagens para apresentar o empreendimento a investidores, com implantação e entorno claros.</p></div>
         </div>
       </div>
@@ -2217,7 +2216,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="ps-body">
               <span class="ps-tag">Modelagem e render</span>
               <h4>3ds Max, Corona Render e pós-produção manual</h4>
-              <p>A primeira entrega traz opções de atmosfera: luz, hora do dia e temperatura de cor. Decidimos isso juntos antes do render final.</p>
+              <p>A primeira entrega traz opções de atmosfera: luz, hora do dia e temperatura de cor. Decidimos isso juntos antes do render final. Você recebe uma atualização toda semana.</p>
             </div>
           </div>
 
